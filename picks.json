@@ -764,7 +764,7 @@
             "oppNetPKPct": 0.83,
             "goalie": {
                 "playerID": "8481668",
-                "confirmed": 0,
+                "confirmed": 1,
                 "careerGamesPlayed": 73,
                 "careerGAA": 3.15066,
                 "careerSavePct": 0.883069,
@@ -1138,15 +1138,15 @@
             "oppShotsAgainstPerGame": 29.69,
             "oppNetPKPct": 0.86,
             "goalie": {
-                "playerID": "8479292",
-                "confirmed": 0,
-                "careerGamesPlayed": 178,
-                "careerGAA": 2.91106,
-                "careerSavePct": 0.900303,
-                "seasonGamesPlayed": 8,
-                "seasonGAA": 3.83518,
-                "seasonSavePct": 0.848649,
-                "goalieName": "Charlie Lindgren"
+                "playerID": "8483532",
+                "confirmed": 1,
+                "careerGamesPlayed": 10,
+                "careerGAA": 3.07574,
+                "careerSavePct": 0.889313,
+                "seasonGamesPlayed": 5,
+                "seasonGAA": 3.60925,
+                "seasonSavePct": 0.869919,
+                "goalieName": "Clay Stevenson"
             },
             "last5Games": [
                 {
@@ -1962,7 +1962,7 @@
                 "evLine": "",
                 "ppLine": "",
                 "bookieOdds": "40.3%",
-                "myModelOdds": "30.6%",
+                "myModelOdds": "28.3%",
                 "daysRest": 0,
                 "lastGameDate": "2026-11-27",
                 "lastGoals": "0",
