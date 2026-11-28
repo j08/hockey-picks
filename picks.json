@@ -313,15 +313,15 @@
             "oppShotsAgainstPerGame": 29.6,
             "oppNetPKPct": 0.94,
             "goalie": {
-                "playerID": "8480193",
-                "confirmed": 0,
-                "careerGamesPlayed": 109,
-                "careerGAA": 3.16069,
-                "careerSavePct": 0.899906,
-                "seasonGamesPlayed": 11,
-                "seasonGAA": 1.88393,
-                "seasonSavePct": 0.930403,
-                "goalieName": "Daniil Tarasov"
+                "playerID": "8476434",
+                "confirmed": 1,
+                "careerGamesPlayed": 578,
+                "careerGAA": 2.88197,
+                "careerSavePct": 0.908584,
+                "seasonGamesPlayed": 15,
+                "seasonGAA": 3.27828,
+                "seasonSavePct": 0.869436,
+                "goalieName": "John Gibson"
             },
             "last5Games": [
                 {
@@ -389,7 +389,7 @@
             "oppNetPKPct": 0.72,
             "goalie": {
                 "playerID": "8481020",
-                "confirmed": 0,
+                "confirmed": 1,
                 "careerGamesPlayed": 87,
                 "careerGAA": 2.94983,
                 "careerSavePct": 0.896818,
@@ -689,7 +689,7 @@
             "oppNetPKPct": 0.93,
             "goalie": {
                 "playerID": "8481692",
-                "confirmed": 0,
+                "confirmed": 1,
                 "careerGamesPlayed": 143,
                 "careerGAA": 2.9129,
                 "careerSavePct": 0.900674,
@@ -989,7 +989,7 @@
             "oppNetPKPct": 0.87,
             "goalie": {
                 "playerID": "8481035",
-                "confirmed": 0,
+                "confirmed": 1,
                 "careerGamesPlayed": 154,
                 "careerGAA": 3.04082,
                 "careerSavePct": 0.883202,
