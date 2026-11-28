@@ -539,7 +539,7 @@
             "oppNetPKPct": 0.74,
             "goalie": {
                 "playerID": "8482076",
-                "confirmed": 0,
+                "confirmed": 1,
                 "careerGamesPlayed": 65,
                 "careerGAA": 2.8926,
                 "careerSavePct": 0.897564,
@@ -1064,7 +1064,7 @@
             "oppNetPKPct": 0.78,
             "goalie": {
                 "playerID": "8476412",
-                "confirmed": 0,
+                "confirmed": 1,
                 "careerGamesPlayed": 384,
                 "careerGAA": 2.87041,
                 "careerSavePct": 0.9023,
@@ -3089,7 +3089,7 @@
                 "team": "PHI",
                 "position": "R",
                 "evLine": "f1",
-                "ppLine": "pp1",
+                "ppLine": "pp2",
                 "bookieOdds": "27.3%",
                 "myModelOdds": "19.9%",
                 "daysRest": 0,
