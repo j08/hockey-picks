@@ -14,7 +14,7 @@
             "oppNetPKPct": 0.79,
             "goalie": {
                 "playerID": "8481519",
-                "confirmed": 0,
+                "confirmed": 1,
                 "careerGamesPlayed": 171,
                 "careerGAA": 2.8764,
                 "careerSavePct": 0.902404,
@@ -88,15 +88,15 @@
             "oppShotsAgainstPerGame": 30.58,
             "oppNetPKPct": 0.82,
             "goalie": {
-                "playerID": "8482661",
-                "confirmed": 0,
-                "careerGamesPlayed": 64,
-                "careerGAA": 2.4825,
-                "careerSavePct": 0.91387,
-                "seasonGamesPlayed": 24,
-                "seasonGAA": 2.1062,
-                "seasonSavePct": 0.919048,
-                "goalieName": "Jesper Wallstedt"
+                "playerID": "8479406",
+                "confirmed": 1,
+                "careerGamesPlayed": 220,
+                "careerGAA": 2.67029,
+                "careerSavePct": 0.910787,
+                "seasonGamesPlayed": 1,
+                "seasonGAA": 2.01624,
+                "seasonSavePct": 0.916667,
+                "goalieName": "Filip Gustavsson"
             },
             "last5Games": [
                 {
