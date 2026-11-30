@@ -163,15 +163,15 @@
             "oppShotsAgainstPerGame": 22.15,
             "oppNetPKPct": 0.88,
             "goalie": {
-                "playerID": "8482193",
-                "confirmed": 0,
-                "careerGamesPlayed": 20,
-                "careerGAA": 2.32282,
-                "careerSavePct": 0.914343,
-                "seasonGamesPlayed": 17,
-                "seasonGAA": 2.46296,
-                "seasonSavePct": 0.906404,
-                "goalieName": "Dylan Garand"
+                "playerID": "8476914",
+                "confirmed": 1,
+                "careerGamesPlayed": 339,
+                "careerGAA": 3.04168,
+                "careerSavePct": 0.900502,
+                "seasonGamesPlayed": 5,
+                "seasonGAA": 2.00758,
+                "seasonSavePct": 0.93007,
+                "goalieName": "Joonas Korpisalo"
             },
             "last5Games": [
                 {
@@ -238,15 +238,15 @@
             "oppShotsAgainstPerGame": 26.62,
             "oppNetPKPct": 0.93,
             "goalie": {
-                "playerID": "8481611",
+                "playerID": "8483548",
                 "confirmed": 0,
-                "careerGamesPlayed": 141,
-                "careerGAA": 2.38101,
-                "careerSavePct": 0.905195,
-                "seasonGamesPlayed": 16,
-                "seasonGAA": 1.813,
-                "seasonSavePct": 0.911315,
-                "goalieName": "Pyotr Kochetkov"
+                "careerGamesPlayed": 49,
+                "careerGAA": 2.50678,
+                "careerSavePct": 0.893966,
+                "seasonGamesPlayed": 10,
+                "seasonGAA": 2.66828,
+                "seasonSavePct": 0.891129,
+                "goalieName": "Brandon Bussi"
             },
             "last5Games": [
                 {
@@ -313,15 +313,15 @@
             "oppShotsAgainstPerGame": 27.88,
             "oppNetPKPct": 0.75,
             "goalie": {
-                "playerID": "8481668",
-                "confirmed": 0,
-                "careerGamesPlayed": 74,
-                "careerGAA": 3.13293,
-                "careerSavePct": 0.883062,
-                "seasonGamesPlayed": 16,
-                "seasonGAA": 3.27834,
-                "seasonSavePct": 0.874092,
-                "goalieName": "Arturs Silovs"
+                "playerID": "8483703",
+                "confirmed": 1,
+                "careerGamesPlayed": 15,
+                "careerGAA": 3.07161,
+                "careerSavePct": 0.891041,
+                "seasonGamesPlayed": 10,
+                "seasonGAA": 3.31251,
+                "seasonSavePct": 0.888889,
+                "goalieName": "Sergei Murashov"
             },
             "last5Games": [
                 {
@@ -389,7 +389,7 @@
             "oppNetPKPct": 0.82,
             "goalie": {
                 "playerID": "8475660",
-                "confirmed": 0,
+                "confirmed": 1,
                 "careerGamesPlayed": 581,
                 "careerGAA": 2.68723,
                 "careerSavePct": 0.910968,
