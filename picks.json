@@ -14,7 +14,7 @@
             "oppNetPKPct": 0.8,
             "goalie": {
                 "playerID": "8477424",
-                "confirmed": 0,
+                "confirmed": 1,
                 "careerGamesPlayed": 486,
                 "careerGAA": 2.73287,
                 "careerSavePct": 0.911799,
@@ -89,7 +89,7 @@
             "oppNetPKPct": 0.94,
             "goalie": {
                 "playerID": "8476999",
-                "confirmed": 0,
+                "confirmed": 1,
                 "careerGamesPlayed": 355,
                 "careerGAA": 2.53075,
                 "careerSavePct": 0.914673,
