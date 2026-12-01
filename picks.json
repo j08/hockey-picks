@@ -164,7 +164,7 @@
             "oppNetPKPct": 0.78,
             "goalie": {
                 "playerID": "8476945",
-                "confirmed": 0,
+                "confirmed": 1,
                 "careerGamesPlayed": 637,
                 "careerGAA": 2.58266,
                 "careerSavePct": 0.915609,
@@ -314,7 +314,7 @@
             "oppNetPKPct": 0.87,
             "goalie": {
                 "playerID": "8478009",
-                "confirmed": 0,
+                "confirmed": 1,
                 "careerGamesPlayed": 326,
                 "careerGAA": 2.58027,
                 "careerSavePct": 0.914949,
@@ -464,7 +464,7 @@
             "oppNetPKPct": 0.62,
             "goalie": {
                 "playerID": "8480313",
-                "confirmed": 0,
+                "confirmed": 1,
                 "careerGamesPlayed": 221,
                 "careerGAA": 2.62363,
                 "careerSavePct": 0.90937,
@@ -2884,8 +2884,8 @@
                 "position": "D",
                 "evLine": "d2",
                 "ppLine": "pp2",
-                "bookieOdds": "15.1%",
-                "myModelOdds": "10.6%",
+                "bookieOdds": "15.5%",
+                "myModelOdds": "10.8%",
                 "daysRest": 2,
                 "lastGameDate": "2026-11-28",
                 "lastGoals": "0",
