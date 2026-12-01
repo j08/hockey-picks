@@ -538,15 +538,15 @@
             "oppShotsAgainstPerGame": 26.67,
             "oppNetPKPct": 0.78,
             "goalie": {
-                "playerID": "8482447",
-                "confirmed": 0,
-                "careerGamesPlayed": 55,
-                "careerGAA": 3.23662,
-                "careerSavePct": 0.884724,
-                "seasonGamesPlayed": 21,
-                "seasonGAA": 3.61287,
-                "seasonSavePct": 0.884176,
-                "goalieName": "Leevi Merilainen"
+                "playerID": "8480947",
+                "confirmed": 1,
+                "careerGamesPlayed": 220,
+                "careerGAA": 3.19511,
+                "careerSavePct": 0.894838,
+                "seasonGamesPlayed": 10,
+                "seasonGAA": 5.6906,
+                "seasonSavePct": 0.815126,
+                "goalieName": "Kevin Lankinen"
             },
             "last5Games": [
                 {
