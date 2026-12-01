@@ -1063,15 +1063,15 @@
             "oppShotsAgainstPerGame": 25.93,
             "oppNetPKPct": 0.79,
             "goalie": {
-                "playerID": "8480843",
-                "confirmed": 0,
-                "careerGamesPlayed": 192,
-                "careerGAA": 3.2807,
-                "careerSavePct": 0.895621,
-                "seasonGamesPlayed": 15,
-                "seasonGAA": 3.9677,
-                "seasonSavePct": 0.858333,
-                "goalieName": "Lukas Dostal"
+                "playerID": "8476316",
+                "confirmed": 1,
+                "careerGamesPlayed": 148,
+                "careerGAA": 2.68299,
+                "careerSavePct": 0.908629,
+                "seasonGamesPlayed": 7,
+                "seasonGAA": 3.02642,
+                "seasonSavePct": 0.877193,
+                "goalieName": "Laurent Brossoit"
             },
             "last5Games": [
                 {
@@ -3323,7 +3323,7 @@
                 "playerID": "8482953",
                 "team": "COL",
                 "position": "L",
-                "evLine": "f4",
+                "evLine": "f3",
                 "ppLine": "",
                 "bookieOdds": "12.6%",
                 "myModelOdds": "10.2%",
