@@ -1214,7 +1214,7 @@
             "oppNetPKPct": 0.8,
             "goalie": {
                 "playerID": "8482221",
-                "confirmed": 0,
+                "confirmed": 1,
                 "careerGamesPlayed": 55,
                 "careerGAA": 3.14294,
                 "careerSavePct": 0.894904,
@@ -1289,7 +1289,7 @@
             "oppNetPKPct": 0.85,
             "goalie": {
                 "playerID": "8480313",
-                "confirmed": 0,
+                "confirmed": 1,
                 "careerGamesPlayed": 222,
                 "careerGAA": 2.61141,
                 "careerSavePct": 0.909705,
@@ -1363,15 +1363,15 @@
             "oppShotsAgainstPerGame": 24.44,
             "oppNetPKPct": 0.9,
             "goalie": {
-                "playerID": "8478916",
+                "playerID": "8483668",
                 "confirmed": 0,
-                "careerGamesPlayed": 188,
-                "careerGAA": 2.87837,
-                "careerSavePct": 0.90267,
-                "seasonGamesPlayed": 15,
-                "seasonGAA": 3.49192,
-                "seasonSavePct": 0.884615,
-                "goalieName": "Joey Daccord"
+                "careerGamesPlayed": 4,
+                "careerGAA": 3.17868,
+                "careerSavePct": 0.875,
+                "seasonGamesPlayed": null,
+                "seasonGAA": null,
+                "seasonSavePct": null,
+                "goalieName": "Nikke Kokko"
             },
             "last5Games": [
                 {
@@ -2105,8 +2105,8 @@
                 "position": "C",
                 "evLine": "f1",
                 "ppLine": "pp1",
-                "bookieOdds": "43.3%",
-                "myModelOdds": "35.4%",
+                "bookieOdds": "43.1%",
+                "myModelOdds": "35.3%",
                 "daysRest": 1,
                 "lastGameDate": "2026-12-01",
                 "lastGoals": "0",
