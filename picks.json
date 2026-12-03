@@ -164,7 +164,7 @@
             "oppNetPKPct": 0.73,
             "goalie": {
                 "playerID": "8476999",
-                "confirmed": 0,
+                "confirmed": 1,
                 "careerGamesPlayed": 356,
                 "careerGAA": 2.5292,
                 "careerSavePct": 0.91472,
@@ -539,7 +539,7 @@
             "oppNetPKPct": 0.91,
             "goalie": {
                 "playerID": "8477968",
-                "confirmed": 0,
+                "confirmed": 1,
                 "careerGamesPlayed": 230,
                 "careerGAA": 3.00534,
                 "careerSavePct": 0.900979,
@@ -1064,7 +1064,7 @@
             "oppNetPKPct": 0.74,
             "goalie": {
                 "playerID": "8481692",
-                "confirmed": 0,
+                "confirmed": 1,
                 "careerGamesPlayed": 144,
                 "careerGAA": 2.89967,
                 "careerSavePct": 0.90114,
