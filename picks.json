@@ -538,15 +538,15 @@
             "oppShotsAgainstPerGame": 26.93,
             "oppNetPKPct": 0.91,
             "goalie": {
-                "playerID": "8482137",
+                "playerID": "8477968",
                 "confirmed": 0,
-                "careerGamesPlayed": 82,
-                "careerGAA": 3.4062,
-                "careerSavePct": 0.888556,
-                "seasonGamesPlayed": 19,
-                "seasonGAA": 3.1973,
-                "seasonSavePct": 0.892035,
-                "goalieName": "Yaroslav Askarov"
+                "careerGamesPlayed": 230,
+                "careerGAA": 3.00534,
+                "careerSavePct": 0.900979,
+                "seasonGamesPlayed": 11,
+                "seasonGAA": 3.60369,
+                "seasonSavePct": 0.883041,
+                "goalieName": "Alex Nedeljkovic"
             },
             "last5Games": [
                 {
