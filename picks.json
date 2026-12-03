@@ -989,7 +989,7 @@
             "oppNetPKPct": 0.94,
             "goalie": {
                 "playerID": "8481519",
-                "confirmed": 0,
+                "confirmed": 1,
                 "careerGamesPlayed": 172,
                 "careerGAA": 2.87109,
                 "careerSavePct": 0.902454,
@@ -1513,15 +1513,15 @@
             "oppShotsAgainstPerGame": 25.37,
             "oppNetPKPct": 0.75,
             "goalie": {
-                "playerID": "8479394",
-                "confirmed": 0,
-                "careerGamesPlayed": 261,
-                "careerGAA": 2.91838,
-                "careerSavePct": 0.903887,
-                "seasonGamesPlayed": 16,
-                "seasonGAA": 2.84487,
-                "seasonSavePct": 0.887255,
-                "goalieName": "Carter Hart"
+                "playerID": "8478499",
+                "confirmed": 1,
+                "careerGamesPlayed": 227,
+                "careerGAA": 2.66957,
+                "careerSavePct": 0.9046,
+                "seasonGamesPlayed": 14,
+                "seasonGAA": 2.56206,
+                "seasonSavePct": 0.899705,
+                "goalieName": "Adin Hill"
             },
             "last5Games": [
                 {
