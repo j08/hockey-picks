@@ -89,7 +89,7 @@
             "oppNetPKPct": 0.84,
             "goalie": {
                 "playerID": "8474593",
-                "confirmed": 0,
+                "confirmed": 1,
                 "careerGamesPlayed": 594,
                 "careerGAA": 2.72971,
                 "careerSavePct": 0.906259,
@@ -838,15 +838,15 @@
             "oppShotsAgainstPerGame": 22.41,
             "oppNetPKPct": 0.88,
             "goalie": {
-                "playerID": "8475660",
-                "confirmed": 0,
-                "careerGamesPlayed": 582,
-                "careerGAA": 2.68782,
-                "careerSavePct": 0.910921,
-                "seasonGamesPlayed": 15,
-                "seasonGAA": 2.63843,
-                "seasonSavePct": 0.905707,
-                "goalieName": "Cam Talbot"
+                "playerID": "8482982",
+                "confirmed": 1,
+                "careerGamesPlayed": 88,
+                "careerGAA": 2.69285,
+                "careerSavePct": 0.909055,
+                "seasonGamesPlayed": 12,
+                "seasonGAA": 3.30223,
+                "seasonSavePct": 0.877622,
+                "goalieName": "Jet Greaves"
             },
             "last5Games": [
                 {
@@ -2546,7 +2546,7 @@
                 "playerID": "8476921",
                 "team": "CAR",
                 "position": "L",
-                "evLine": "f4",
+                "evLine": "f3",
                 "ppLine": "",
                 "bookieOdds": "17.3%",
                 "myModelOdds": "13.3%",
