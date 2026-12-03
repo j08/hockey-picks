@@ -464,7 +464,7 @@
             "oppNetPKPct": 0.76,
             "goalie": {
                 "playerID": "8482193",
-                "confirmed": 0,
+                "confirmed": 1,
                 "careerGamesPlayed": 20,
                 "careerGAA": 2.32282,
                 "careerSavePct": 0.914343,
@@ -613,15 +613,15 @@
             "oppShotsAgainstPerGame": 28.52,
             "oppNetPKPct": 0.91,
             "goalie": {
-                "playerID": "8478435",
-                "confirmed": 0,
-                "careerGamesPlayed": 172,
-                "careerGAA": 2.84308,
-                "careerSavePct": 0.896698,
+                "playerID": "8479361",
+                "confirmed": 1,
+                "careerGamesPlayed": 132,
+                "careerGAA": 2.97026,
+                "careerSavePct": 0.904571,
                 "seasonGamesPlayed": 15,
-                "seasonGAA": 3.19102,
-                "seasonSavePct": 0.879795,
-                "goalieName": "Dan Vladar"
+                "seasonGAA": 3.21459,
+                "seasonSavePct": 0.888889,
+                "goalieName": "Joseph Woll"
             },
             "last5Games": [
                 {
