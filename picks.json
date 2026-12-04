@@ -388,15 +388,15 @@
             "oppShotsAgainstPerGame": 30.9,
             "oppNetPKPct": 0.63,
             "goalie": {
-                "playerID": "8479312",
-                "confirmed": 0,
-                "careerGamesPlayed": 154,
-                "careerGAA": 2.93977,
-                "careerSavePct": 0.903164,
-                "seasonGamesPlayed": 5,
-                "seasonGAA": 3.09963,
-                "seasonSavePct": 0.897059,
-                "goalieName": "Alex Lyon"
+                "playerID": "8481551",
+                "confirmed": 1,
+                "careerGamesPlayed": 25,
+                "careerGAA": 2.99371,
+                "careerSavePct": 0.895137,
+                "seasonGamesPlayed": 9,
+                "seasonGAA": 3.18089,
+                "seasonSavePct": 0.876847,
+                "goalieName": "Colten Ellis"
             },
             "last5Games": [
                 {
