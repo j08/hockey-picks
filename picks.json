@@ -914,7 +914,7 @@
             "oppNetPKPct": 0.84,
             "goalie": {
                 "playerID": "8476914",
-                "confirmed": 0,
+                "confirmed": 1,
                 "careerGamesPlayed": 340,
                 "careerGAA": 3.04791,
                 "careerSavePct": 0.900344,
@@ -988,15 +988,15 @@
             "oppShotsAgainstPerGame": 26.86,
             "oppNetPKPct": 0.91,
             "goalie": {
-                "playerID": "8478406",
-                "confirmed": 0,
-                "careerGamesPlayed": 311,
-                "careerGAA": 2.86896,
-                "careerSavePct": 0.905556,
-                "seasonGamesPlayed": 20,
-                "seasonGAA": 2.46811,
-                "seasonSavePct": 0.90625,
-                "goalieName": "MacKenzie Blackwood"
+                "playerID": "8475809",
+                "confirmed": 1,
+                "careerGamesPlayed": 208,
+                "careerGAA": 2.69255,
+                "careerSavePct": 0.908806,
+                "seasonGamesPlayed": 9,
+                "seasonGAA": 2.94012,
+                "seasonSavePct": 0.899598,
+                "goalieName": "Scott Wedgewood"
             },
             "last5Games": [
                 {
