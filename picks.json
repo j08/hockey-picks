@@ -163,15 +163,15 @@
             "oppShotsAgainstPerGame": 29,
             "oppNetPKPct": 0.95,
             "goalie": {
-                "playerID": "8480981",
-                "confirmed": 0,
-                "careerGamesPlayed": 136,
-                "careerGAA": 2.6025,
-                "careerSavePct": 0.910501,
-                "seasonGamesPlayed": 21,
-                "seasonGAA": 2.27734,
-                "seasonSavePct": 0.92,
-                "goalieName": "Joel Hofer"
+                "playerID": "8476412",
+                "confirmed": 1,
+                "careerGamesPlayed": 385,
+                "careerGAA": 2.87347,
+                "careerSavePct": 0.902229,
+                "seasonGamesPlayed": 8,
+                "seasonGAA": 4.67418,
+                "seasonSavePct": 0.850806,
+                "goalieName": "Jordan Binnington"
             },
             "last5Games": [
                 {
