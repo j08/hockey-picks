@@ -389,7 +389,7 @@
             "oppNetPKPct": 0.85,
             "goalie": {
                 "playerID": "8480280",
-                "confirmed": 0,
+                "confirmed": 1,
                 "careerGamesPlayed": 266,
                 "careerGAA": 2.62152,
                 "careerSavePct": 0.908931,
@@ -839,7 +839,7 @@
             "oppNetPKPct": 0.84,
             "goalie": {
                 "playerID": "8475809",
-                "confirmed": 0,
+                "confirmed": 1,
                 "careerGamesPlayed": 209,
                 "careerGAA": 2.69327,
                 "careerSavePct": 0.908586,
@@ -1063,15 +1063,15 @@
             "oppShotsAgainstPerGame": 28.97,
             "oppNetPKPct": 0.95,
             "goalie": {
-                "playerID": "8481692",
-                "confirmed": 0,
-                "careerGamesPlayed": 147,
-                "careerGAA": 2.93458,
-                "careerSavePct": 0.899681,
-                "seasonGamesPlayed": 18,
-                "seasonGAA": 3.51658,
-                "seasonSavePct": 0.872651,
-                "goalieName": "Dustin Wolf"
+                "playerID": "8482445",
+                "confirmed": 1,
+                "careerGamesPlayed": 51,
+                "careerGAA": 3.03222,
+                "careerSavePct": 0.902166,
+                "seasonGamesPlayed": 14,
+                "seasonGAA": 3.0369,
+                "seasonSavePct": 0.903061,
+                "goalieName": "Devin Cooley"
             },
             "last5Games": [
                 {
@@ -2543,7 +2543,7 @@
                 "evLine": "f1",
                 "ppLine": "pp1",
                 "bookieOdds": "40.2%",
-                "myModelOdds": "29.0%",
+                "myModelOdds": "30.3%",
                 "daysRest": 7,
                 "lastGameDate": "2026-11-30",
                 "lastGoals": "0",
@@ -2772,7 +2772,7 @@
                 "team": "MTL",
                 "position": "L",
                 "evLine": "f1",
-                "ppLine": "pp1",
+                "ppLine": "pp2",
                 "bookieOdds": "28.2%",
                 "myModelOdds": "20.3%",
                 "daysRest": 1,
