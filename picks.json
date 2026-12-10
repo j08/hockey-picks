@@ -314,7 +314,7 @@
             "oppNetPKPct": 0.88,
             "goalie": {
                 "playerID": "8476999",
-                "confirmed": 0,
+                "confirmed": 1,
                 "careerGamesPlayed": 360,
                 "careerGAA": 2.52173,
                 "careerSavePct": 0.914831,
@@ -913,15 +913,15 @@
             "oppShotsAgainstPerGame": 25.76,
             "oppNetPKPct": 0.77,
             "goalie": {
-                "playerID": "8475660",
+                "playerID": "8482982",
                 "confirmed": 0,
-                "careerGamesPlayed": 583,
-                "careerGAA": 2.68477,
-                "careerSavePct": 0.910979,
-                "seasonGamesPlayed": 16,
-                "seasonGAA": 2.53228,
-                "seasonSavePct": 0.908235,
-                "goalieName": "Cam Talbot"
+                "careerGamesPlayed": 90,
+                "careerGAA": 2.67462,
+                "careerSavePct": 0.910271,
+                "seasonGamesPlayed": 14,
+                "seasonGAA": 3.07585,
+                "seasonSavePct": 0.893151,
+                "goalieName": "Jet Greaves"
             },
             "last5Games": [
                 {
@@ -2924,7 +2924,7 @@
                 "evLine": "f4",
                 "ppLine": "pp2",
                 "bookieOdds": "13.3%",
-                "myModelOdds": "24.1%",
+                "myModelOdds": "24.2%",
                 "daysRest": 1,
                 "lastGameDate": "2026-12-08",
                 "lastGoals": "0",
