@@ -313,15 +313,15 @@
             "oppShotsAgainstPerGame": 26.8,
             "oppNetPKPct": 0.85,
             "goalie": {
-                "playerID": "8484170",
-                "confirmed": 0,
-                "careerGamesPlayed": 38,
-                "careerGAA": 2.50012,
-                "careerSavePct": 0.907498,
-                "seasonGamesPlayed": 21,
-                "seasonGAA": 2.55282,
-                "seasonSavePct": 0.906736,
-                "goalieName": "Jacob Fowler"
+                "playerID": "8482487",
+                "confirmed": 1,
+                "careerGamesPlayed": 72,
+                "careerGAA": 2.87829,
+                "careerSavePct": 0.897383,
+                "seasonGamesPlayed": 13,
+                "seasonGAA": 3.35602,
+                "seasonSavePct": 0.86646,
+                "goalieName": "Jakub Dobes"
             },
             "last5Games": [
                 {
