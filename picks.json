@@ -389,7 +389,7 @@
             "oppNetPKPct": 0.7,
             "goalie": {
                 "playerID": "8475311",
-                "confirmed": 0,
+                "confirmed": 1,
                 "careerGamesPlayed": 508,
                 "careerGAA": 2.58722,
                 "careerSavePct": 0.911858,
@@ -1139,7 +1139,7 @@
             "oppNetPKPct": 0.93,
             "goalie": {
                 "playerID": "8475831",
-                "confirmed": 0,
+                "confirmed": 1,
                 "careerGamesPlayed": 418,
                 "careerGAA": 2.66321,
                 "careerSavePct": 0.907617,
@@ -1439,7 +1439,7 @@
             "oppNetPKPct": 0.8,
             "goalie": {
                 "playerID": "8478009",
-                "confirmed": 0,
+                "confirmed": 1,
                 "careerGamesPlayed": 330,
                 "careerGAA": 2.5848,
                 "careerSavePct": 0.914867,
@@ -3365,7 +3365,7 @@
                 "team": "NYR",
                 "position": "D",
                 "evLine": "d2",
-                "ppLine": "pp2",
+                "ppLine": "",
                 "bookieOdds": "9.8%",
                 "myModelOdds": "7.4%",
                 "daysRest": 1,
