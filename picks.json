@@ -164,7 +164,7 @@
             "oppNetPKPct": 0.84,
             "goalie": {
                 "playerID": "8483710",
-                "confirmed": 0,
+                "confirmed": 1,
                 "careerGamesPlayed": 35,
                 "careerGAA": 3.04469,
                 "careerSavePct": 0.897155,
@@ -2341,7 +2341,7 @@
                 "evLine": "f1",
                 "ppLine": "pp1",
                 "bookieOdds": "29.5%",
-                "myModelOdds": "21.3%",
+                "myModelOdds": "21.4%",
                 "daysRest": 1,
                 "lastGameDate": "2026-12-15",
                 "lastGoals": "0",
