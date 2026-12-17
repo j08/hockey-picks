@@ -239,7 +239,7 @@
             "oppNetPKPct": 0.79,
             "goalie": {
                 "playerID": "8481692",
-                "confirmed": 0,
+                "confirmed": 1,
                 "careerGamesPlayed": 149,
                 "careerGAA": 2.93547,
                 "careerSavePct": 0.899952,
@@ -2191,7 +2191,7 @@
                 "playerID": "8479987",
                 "team": "BOS",
                 "position": "C",
-                "evLine": "f2",
+                "evLine": "f3",
                 "ppLine": "pp1",
                 "bookieOdds": "33.5%",
                 "myModelOdds": "26.7%",
