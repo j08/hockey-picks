@@ -538,15 +538,15 @@
             "oppShotsAgainstPerGame": 27.31,
             "oppNetPKPct": 0.79,
             "goalie": {
-                "playerID": "8480193",
-                "confirmed": 0,
-                "careerGamesPlayed": 115,
-                "careerGAA": 3.22638,
-                "careerSavePct": 0.896668,
-                "seasonGamesPlayed": 16,
-                "seasonGAA": 2.73957,
-                "seasonSavePct": 0.893733,
-                "goalieName": "Daniil Tarasov"
+                "playerID": "8476434",
+                "confirmed": 1,
+                "careerGamesPlayed": 581,
+                "careerGAA": 2.88724,
+                "careerSavePct": 0.90828,
+                "seasonGamesPlayed": 18,
+                "seasonGAA": 3.3989,
+                "seasonSavePct": 0.861183,
+                "goalieName": "John Gibson"
             },
             "last5Games": [
                 {
@@ -1310,7 +1310,7 @@
                 "evLine": "",
                 "ppLine": "",
                 "bookieOdds": "39.2%",
-                "myModelOdds": "27.6%",
+                "myModelOdds": "29.9%",
                 "daysRest": 0,
                 "lastGameDate": "2026-12-17",
                 "lastGoals": "0",
