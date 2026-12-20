@@ -14,7 +14,7 @@
             "oppNetPKPct": 0.79,
             "goalie": {
                 "playerID": "8480280",
-                "confirmed": 0,
+                "confirmed": 1,
                 "careerGamesPlayed": 270,
                 "careerGAA": 2.66215,
                 "careerSavePct": 0.907563,
@@ -988,15 +988,15 @@
             "oppShotsAgainstPerGame": 29.41,
             "oppNetPKPct": 0.89,
             "goalie": {
-                "playerID": "8476914",
-                "confirmed": 0,
-                "careerGamesPlayed": 345,
-                "careerGAA": 3.06865,
-                "careerSavePct": 0.899641,
-                "seasonGamesPlayed": 11,
-                "seasonGAA": 3.36457,
-                "seasonSavePct": 0.8875,
-                "goalieName": "Joonas Korpisalo"
+                "playerID": "8482193",
+                "confirmed": 1,
+                "careerGamesPlayed": 25,
+                "careerGAA": 2.54287,
+                "careerSavePct": 0.909667,
+                "seasonGamesPlayed": 22,
+                "seasonGAA": 2.68687,
+                "seasonSavePct": 0.902804,
+                "goalieName": "Dylan Garand"
             },
             "last5Games": [
                 {
@@ -1705,7 +1705,7 @@
                 "evLine": "f1",
                 "ppLine": "pp1",
                 "bookieOdds": "39.2%",
-                "myModelOdds": "29.3%",
+                "myModelOdds": "30.9%",
                 "daysRest": 0,
                 "lastGameDate": "2026-12-19",
                 "lastGoals": "0",
@@ -1803,7 +1803,7 @@
                 "evLine": "f1",
                 "ppLine": "pp1",
                 "bookieOdds": "41.7%",
-                "myModelOdds": "30.5%",
+                "myModelOdds": "30.9%",
                 "daysRest": 0,
                 "lastGameDate": "2026-12-19",
                 "lastGoals": "1",
