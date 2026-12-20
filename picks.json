@@ -88,15 +88,15 @@
             "oppShotsAgainstPerGame": 28.48,
             "oppNetPKPct": 0.8,
             "goalie": {
-                "playerID": "8479361",
-                "confirmed": 0,
-                "careerGamesPlayed": 139,
-                "careerGAA": 2.93511,
-                "careerSavePct": 0.904968,
-                "seasonGamesPlayed": 22,
-                "seasonGAA": 2.91982,
-                "seasonSavePct": 0.896272,
-                "goalieName": "Joseph Woll"
+                "playerID": "8482783",
+                "confirmed": 1,
+                "careerGamesPlayed": 21,
+                "careerGAA": 3.64016,
+                "careerSavePct": 0.863135,
+                "seasonGamesPlayed": null,
+                "seasonGAA": null,
+                "seasonSavePct": null,
+                "goalieName": "Aleksei Kolosov"
             },
             "last5Games": [
                 {
@@ -1705,7 +1705,7 @@
                 "evLine": "f1",
                 "ppLine": "pp1",
                 "bookieOdds": "39.2%",
-                "myModelOdds": "29.3%",
+                "myModelOdds": "30.9%",
                 "daysRest": 0,
                 "lastGameDate": "2026-12-19",
                 "lastGoals": "0",
