@@ -688,15 +688,15 @@
             "oppShotsAgainstPerGame": 25.51,
             "oppNetPKPct": 0.89,
             "goalie": {
-                "playerID": "8481611",
+                "playerID": "8483548",
                 "confirmed": 0,
-                "careerGamesPlayed": 146,
-                "careerGAA": 2.3596,
-                "careerSavePct": 0.905601,
-                "seasonGamesPlayed": 21,
-                "seasonGAA": 1.80568,
-                "seasonSavePct": 0.913043,
-                "goalieName": "Pyotr Kochetkov"
+                "careerGamesPlayed": 53,
+                "careerGAA": 2.43168,
+                "careerSavePct": 0.898903,
+                "seasonGamesPlayed": 14,
+                "seasonGAA": 2.33812,
+                "seasonSavePct": 0.909341,
+                "goalieName": "Brandon Bussi"
             },
             "last5Games": [
                 {
