@@ -13,15 +13,15 @@
             "oppShotsAgainstPerGame": 25.71,
             "oppNetPKPct": 0.83,
             "goalie": {
-                "playerID": "8476932",
-                "confirmed": 0,
-                "careerGamesPlayed": 187,
-                "careerGAA": 2.66804,
-                "careerSavePct": 0.912951,
-                "seasonGamesPlayed": 19,
-                "seasonGAA": 2.72954,
-                "seasonSavePct": 0.90681,
-                "goalieName": "Anthony Stolarz"
+                "playerID": "8475683",
+                "confirmed": 1,
+                "careerGamesPlayed": 824,
+                "careerGAA": 2.62746,
+                "careerSavePct": 0.911579,
+                "seasonGamesPlayed": 18,
+                "seasonGAA": 3.50769,
+                "seasonSavePct": 0.881453,
+                "goalieName": "Sergei Bobrovsky"
             },
             "last5Games": [
                 {
