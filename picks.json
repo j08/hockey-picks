@@ -913,15 +913,15 @@
             "oppShotsAgainstPerGame": 28.32,
             "oppNetPKPct": 0.74,
             "goalie": {
-                "playerID": "8482447",
-                "confirmed": 0,
-                "careerGamesPlayed": 62,
-                "careerGAA": 3.23816,
-                "careerSavePct": 0.88381,
-                "seasonGamesPlayed": 28,
-                "seasonGAA": 3.52652,
-                "seasonSavePct": 0.882429,
-                "goalieName": "Leevi Merilainen"
+                "playerID": "8480947",
+                "confirmed": 1,
+                "careerGamesPlayed": 225,
+                "careerGAA": 3.18682,
+                "careerSavePct": 0.894646,
+                "seasonGamesPlayed": 15,
+                "seasonGAA": 4.63187,
+                "seasonSavePct": 0.837143,
+                "goalieName": "Kevin Lankinen"
             },
             "last5Games": [
                 {
@@ -3094,7 +3094,7 @@
                 "team": "WPG",
                 "position": "D",
                 "evLine": "d1",
-                "ppLine": "",
+                "ppLine": "pp2",
                 "bookieOdds": "9.1%",
                 "myModelOdds": "6.7%",
                 "daysRest": 1,
