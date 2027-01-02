@@ -314,7 +314,7 @@
             "oppNetPKPct": 0.76,
             "goalie": {
                 "playerID": "8476883",
-                "confirmed": 0,
+                "confirmed": 1,
                 "careerGamesPlayed": 627,
                 "careerGAA": 2.50457,
                 "careerSavePct": 0.915882,
@@ -464,7 +464,7 @@
             "oppNetPKPct": 0.83,
             "goalie": {
                 "playerID": "8480313",
-                "confirmed": 0,
+                "confirmed": 1,
                 "careerGamesPlayed": 234,
                 "careerGAA": 2.5888,
                 "careerSavePct": 0.909511,
@@ -539,7 +539,7 @@
             "oppNetPKPct": 0.83,
             "goalie": {
                 "playerID": "8476999",
-                "confirmed": 0,
+                "confirmed": 1,
                 "careerGamesPlayed": 367,
                 "careerGAA": 2.51732,
                 "careerSavePct": 0.914767,
@@ -3863,7 +3863,7 @@
                 "playerID": "8480145",
                 "team": "WPG",
                 "position": "D",
-                "evLine": "d2",
+                "evLine": "d1",
                 "ppLine": "pp2",
                 "bookieOdds": "11.6%",
                 "myModelOdds": "9.7%",
